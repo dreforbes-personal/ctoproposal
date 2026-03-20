@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merit Financial Advisors - Technology Leadership Proposal | Dre Forbes</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&display=swap');
+
+  :root {
+    --black: #111111;
+    --dark-gray: #333333;
+    --mid-gray: #666666;
+    --light-gray: #999999;
+    --border: #e5e5e5;
+    --border-light: #f0f0f0;
+    --bg-page: #ffffff;
+    --bg-surface: #fafafa;
+    --accent: #b91c1c;
+    --accent-light: rgba(185, 28, 28, 0.06);
+  }
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Source Sans 3', 'Source Sans Pro', -apple-system, sans-serif;
+    background: var(--bg-page);
+    color: var(--dark-gray);
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article { max-width: 740px; margin: 0 auto; padding: 60px 24px 80px; }
+
+  /* ===== MASTHEAD ===== */
+  .masthead {
+    text-align: center;
+    padding: 48px 0 40px;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 48px;
+  }
+  .masthead-label {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.7rem; font-weight: 600; letter-spacing: 4px;
+    text-transform: uppercase; color: var(--light-gray); margin-bottom: 28px;
+  }
+  .masthead-name {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 700;
+    color: var(--black); letter-spacing: -0.02em; line-height: 1.15;
+  }
+  .masthead-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(1rem, 2.5vw, 1.3rem); font-weight: 400;
+    font-style: italic; color: var(--mid-gray); margin-top: 6px;
+  }
+  .masthead-meta {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.85rem; font-weight: 400; color: var(--light-gray); margin-top: 20px;
+  }
+  .masthead-confidential {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.7rem; font-weight: 600; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--light-gray);
+    margin-top: 24px; border-top: 1px solid var(--border-light);
+    padding-top: 16px; display: inline-block;
+  }
+
+  /* ===== TOC ===== */
+  .toc {
+    margin-bottom: 56px; padding-bottom: 48px; border-bottom: 1px solid var(--border);
+  }
+  .toc-label {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.7rem; font-weight: 600; letter-spacing: 4px;
+    text-transform: uppercase; color: var(--light-gray); margin-bottom: 20px;
+  }
+  .toc-list { list-style: none; columns: 2; column-gap: 40px; }
+  .toc-list li { break-inside: avoid; margin-bottom: 8px; }
+  .toc-list a {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.95rem; font-weight: 400; color: var(--mid-gray);
+    text-decoration: none; transition: color 0.15s;
+    display: flex; gap: 12px; align-items: baseline;
+  }
+  .toc-list a:hover { color: var(--black); }
+  .toc-list .toc-num {
+    font-size: 0.8rem; font-weight: 500; color: var(--light-gray);
+    min-width: 32px; flex-shrink: 0;
+  }
+
+  /* ===== SECTIONS ===== */
+  section { margin-bottom: 64px; scroll-margin-top: 32px; }
+  .section-label {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.7rem; font-weight: 600; letter-spacing: 3px;
+    text-transform: uppercase; color: var(--light-gray); margin-bottom: 8px;
+  }
+  .section-rule { border: none; border-top: 1px solid var(--border); margin-bottom: 12px; }
+  .section-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(1.3rem, 3vw, 1.6rem); font-weight: 700;
+    color: var(--black); line-height: 1.3; margin-bottom: 20px;
+  }
+
+  /* ===== PROSE ===== */
+  .prose { margin-bottom: 20px; font-size: 1rem; color: var(--dark-gray); }
+  .prose strong { color: var(--black); }
+  .statement {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.15rem; font-weight: 600; font-style: italic;
+    color: var(--black); margin: 28px 0;
+  }
+
+  /* ===== CALLOUT ===== */
+  .callout {
+    border-left: 4px solid var(--border); padding: 20px 24px;
+    margin: 28px 0; background: var(--bg-surface);
+  }
+  .callout p { font-size: 0.95rem; color: var(--dark-gray); }
+  .callout strong { color: var(--black); }
+  .callout.accent { border-left-color: var(--accent); background: var(--accent-light); }
+
+  /* ===== NUMBERS ===== */
+  .number-row {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+    margin: 32px 0; padding: 32px 0;
+    border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    text-align: center;
+  }
+  .number-row.four { grid-template-columns: repeat(4, 1fr); }
+  .big-number {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(1.8rem, 4.5vw, 2.6rem); font-weight: 800;
+    color: var(--black); line-height: 1; letter-spacing: -0.02em;
+  }
+  .big-label {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.75rem; font-weight: 500; letter-spacing: 1px;
+    text-transform: uppercase; color: var(--light-gray); margin-top: 8px;
+  }
+
+  /* ===== TABLES ===== */
+  .data-table {
+    width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 0.9rem;
+  }
+  .data-table thead th {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.72rem; font-weight: 700; letter-spacing: 1.5px;
+    text-transform: uppercase; color: var(--light-gray); text-align: left;
+    padding: 0 12px 10px 0; border-bottom: 2px solid var(--black);
+  }
+  .data-table tbody td {
+    padding: 12px 12px 12px 0; border-bottom: 1px solid var(--border-light);
+    vertical-align: top; color: var(--dark-gray);
+  }
+  .data-table tbody tr:last-child td { border-bottom: none; }
+  .data-table .row-label { font-weight: 600; color: var(--black); }
+  .data-table .row-total td {
+    border-top: 2px solid var(--black); border-bottom: none;
+    font-weight: 700; color: var(--black); padding-top: 14px;
+  }
+  .salary-fig {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 600; color: var(--black); white-space: nowrap;
+  }
+  .comp-notes { font-size: 0.85rem; color: var(--mid-gray); }
+
+  /* ===== VALIDATION ===== */
+  .validation {
+    border-left: 4px solid var(--border); padding: 16px 24px; margin: 20px 0;
+  }
+  .validation p {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.05rem; font-style: italic; color: var(--dark-gray); line-height: 1.6;
+  }
+  .validation .attribution {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.82rem; font-weight: 500; font-style: normal;
+    color: var(--light-gray); margin-top: 8px;
+  }
+
+  /* ===== PROBLEM BLOCKS ===== */
+  .problem-block { padding: 36px 0; border-bottom: 1px solid var(--border); }
+  .problem-block:first-of-type { border-top: 1px solid var(--border); }
+  .problem-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.15rem; font-weight: 700; color: var(--black); margin-bottom: 16px;
+  }
+  .problem-block ul { padding-left: 20px; margin: 12px 0; }
+  .problem-block li { font-size: 0.95rem; color: var(--dark-gray); margin-bottom: 6px; }
+  .solution {
+    margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--border-light);
+  }
+  .solution-label {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.72rem; font-weight: 700; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--light-gray); margin-bottom: 6px;
+  }
+
+  /* ===== PHASES ===== */
+  .phase-block { padding: 28px 0; border-bottom: 1px solid var(--border-light); }
+  .phase-block:last-of-type { border-bottom: 1px solid var(--border); }
+  .phase-label {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.72rem; font-weight: 700; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--light-gray); margin-bottom: 4px;
+  }
+  .phase-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.1rem; font-weight: 700; color: var(--black); margin-bottom: 12px;
+  }
+  .phase-block ul { padding-left: 20px; margin: 0; }
+  .phase-block li { font-size: 0.92rem; color: var(--dark-gray); margin-bottom: 4px; }
+
+  /* ===== FOOTER ===== */
+  .report-footer {
+    text-align: center; padding: 40px 0 0; border-top: 1px solid var(--border); margin-top: 64px;
+  }
+  .report-footer p {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.75rem; font-weight: 500; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--light-gray);
+  }
+
+  /* ===== DELIVERABLE ===== */
+  .deliverable {
+    font-size: 0.92rem; font-weight: 600; color: var(--accent);
+    margin-top: 12px; font-style: italic;
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 640px) {
+    article { padding: 32px 16px 60px; }
+    .toc-list { columns: 1; }
+    .number-row { grid-template-columns: 1fr 1fr; gap: 20px; }
+    .number-row.four { grid-template-columns: 1fr 1fr; }
+  }
+
+  /* ===== PRINT ===== */
+  @media print {
+    body { font-size: 11pt; }
+    article { max-width: 100%; padding: 0; }
+    .toc { display: none; }
+    .masthead { border-top: 2px solid #000; padding-top: 24px; }
+    section { page-break-inside: avoid; }
+    .callout.accent { border-left-color: #000; background: none; }
+    a { color: inherit; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+
+<article>
+
+<!-- ===== MASTHEAD ===== -->
+<header class="masthead">
+  <div class="masthead-label">Technology Leadership Proposal</div>
+  <h1 class="masthead-name">Merit Financial Advisors</h1>
+  <div class="masthead-title">Chief Technology Officer - Partner Track</div>
+  <div class="masthead-meta">Dre Forbes &middot; Atlanta, Georgia &middot; March 2026</div>
+  <div class="masthead-confidential">Confidential</div>
+</header>
+
+<!-- ===== TOC ===== -->
+<nav class="toc">
+  <div class="toc-label">Contents</div>
+  <ol class="toc-list">
+    <li><a href="#opportunity"><span class="toc-num">I.</span> The Opportunity</a></li>
+    <li><a href="#who"><span class="toc-num">II.</span> Who I Am</a></li>
+    <li><a href="#problems"><span class="toc-num">III.</span> The Problems I Solve</a></li>
+    <li><a href="#roadmap"><span class="toc-num">IV.</span> How I Move Merit Into the Future</a></li>
+    <li><a href="#role"><span class="toc-num">V.</span> The Role: CTO - Partner Track</a></li>
+    <li><a href="#compensation"><span class="toc-num">VI.</span> Compensation</a></li>
+    <li><a href="#close"><span class="toc-num">VII.</span> Why Me, Why Now</a></li>
+  </ol>
+</nav>
+
+<!-- ===== I. THE OPPORTUNITY ===== -->
+<section id="opportunity">
+  <div class="section-label">Section I</div>
+  <hr class="section-rule">
+  <h2 class="section-heading">The Opportunity</h2>
+
+  <p class="prose">Merit Financial Advisors has grown from $6B to $24B in three years. You've completed 50+ acquisitions. You're targeting 15 more in 2026. You just signed a strategic partnership with OneVest to deploy an agentic wealth operating system across 55+ offices.</p>
+
+  <p class="statement">And you don't have a dedicated technology executive.</p>
+
+  <p class="prose">Your last senior technology leader - JP Pattinson, VP of Technology - departed in September 2024 for MAI Capital Management, where he was given the title Chief Digital &amp; Technology Officer. He built your tech team from 2 people to 12. He led the Salesforce FSC customization, the Orion integration, and the SharePoint migration. That seat has been empty for 18 months.</p>
+
+  <p class="prose">Technology implementations are currently managed as part of a broader operational mandate. That works for day-to-day, but it's not the same as having a dedicated technology executive who owns the architecture, the vendor ecosystem, the M&amp;A integration playbook, and the long-term platform roadmap.</p>
+
+  <div class="number-row">
+    <div><div class="big-number">$24B</div><div class="big-label">Assets Under Advisement</div></div>
+    <div><div class="big-number">50+</div><div class="big-label">Acquisitions Completed</div></div>
+    <div><div class="big-number">18 mo.</div><div class="big-label">Without a Tech Executive</div></div>
+  </div>
+
+  <p class="statement">Merit's stated mission is to build the "RIA of the Future." That requires a technology leader whose only job is making that real.</p>
+</section>
+
+<!-- ===== II. WHO I AM ===== -->
+<section id="who">
+  <div class="section-label">Section II</div>
+  <hr class="section-rule">
+  <h2 class="section-heading">Who I Am</h2>
+
+  <p class="prose">I'm Dre Forbes. I'm the Director of Technology at Balentine, a wealth management RIA headquartered in Atlanta with $7.5B in AUA. I am a solo technology leader who single-handedly built and maintains the firm's entire tech stack.</p>
+
+  <p class="statement">I am not a manager who delegates. I am an architect who builds.</p>
+
+  <table class="data-table">
+    <thead>
+      <tr><th>Dimension</th><th>What I've Done</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="row-label">Salesforce FSC</span></td>
+        <td>178 Lightning Web Components, 200+ Apex classes, 128 custom objects. Custom case workflows, dashboards, automated integrations. Currently leading an FSC org-to-org migration.</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">Custom Platform</span></td>
+        <td>15 production domains, 120+ API routes, 50+ integrations on Express.js + React + PostgreSQL. Budget app, project management, client portals, onboarding flows, document management - all built by me.</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">AI &amp; MCP</span></td>
+        <td>200+ MCP agent tools. Built an on-prem RAG + MCP AI agent (Threadripper, 128GB RAM, Qdrant) unifying Salesforce, Box, Addepar, and Microsoft Graph. Deployed Claude AI org-wide. CEO and CIO have both publicly recognized my AI leadership.</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">Cybersecurity</span></td>
+        <td>Rebuilt the firm's cybersecurity program on NIST/ISO 27001/CIS Controls. Passed SEC exam with zero findings. Manages Duo, Proofpoint, Huntress EDR, and the full identity stack.</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">Custodian Migration</span></td>
+        <td>Currently executing a Pershing-to-Fidelity custodian migration - including SAML SSO (Rippling &rarr; Keycloak &rarr; Fidelity with DigiCert OV certs), TLS/SMTP configuration, and rebuilding the account opening workflow internally in Salesforce after eliminating a $140K/year vendor.</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">Infrastructure</span></td>
+        <td>Office 365, Azure, Meraki, NinjaOne, Rippling, Box, Slack, Zoom, GoDaddy, Keeper - all managed by me and one direct report.</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">Financial Impact</span></td>
+        <td>~$950K in hard cost savings (MSP elimination, Salesforce dev team replacement, infrastructure reduction). ~$6M+ in avoided costs and productivity gains. ~$7M total value delivered.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="section-label" style="margin-top:32px;margin-bottom:16px;">External Validation</div>
+
+  <div class="validation">
+    <p>&ldquo;I was surprised your technology was better than Focus's affiliate firms collectively.&rdquo;</p>
+    <div class="attribution">Former Focus Financial Partners executive ($520B AUM), now at Balentine</div>
+  </div>
+
+  <div class="validation">
+    <p>&ldquo;Balentine's tech is 3-4 years ahead of where Merit's is today.&rdquo;</p>
+    <div class="attribution">Head of Wealth Solutions, Merit Financial Advisors</div>
+  </div>
+</section>
+
+<!-- ===== III. THE PROBLEMS I SOLVE ===== -->
+<section id="problems">
+  <div class="section-label">Section III</div>
+  <hr class="section-rule">
+  <h2 class="section-heading">The Problems I Solve</h2>
+
+  <!-- Problem 1 -->
+  <div class="problem-block">
+    <h3 class="problem-heading">Problem 1: The Technology Leadership Gap</h3>
+
+    <p class="prose">Merit invested $4M+ in technology since 2020 and calls it a "competitive differentiator." But the person who drove that transformation is gone, and no one at the executive level owns the technology vision full-time. Technology decisions are currently embedded within broader operational responsibilities - which means they compete for attention with M&amp;A onboarding, business development, and day-to-day operations. That's not a technology strategy - it's a byproduct of a gap that hasn't been filled.</p>
+
+    <div class="solution">
+      <div class="solution-label">My Solution</div>
+      <p class="prose" style="margin-bottom:0;">I become the single accountable leader for Merit's technology vision, stack, team, and vendor ecosystem. I own the roadmap that turns technology from a support function into the engine that makes 15 acquisitions per year actually work.</p>
+    </div>
+  </div>
+
+  <!-- Problem 2 -->
+  <div class="problem-block">
+    <h3 class="problem-heading">Problem 2: The OneVest Deployment Has No Architect</h3>
+
+    <p class="prose">You just signed a strategic partnership with OneVest - an AI-native, modular wealth operating system backed by Salesforce Ventures. But OneVest doesn't deploy itself. Someone has to:</p>
+    <ul>
+      <li>Map it to your existing Salesforce FSC data model</li>
+      <li>Define the integration architecture with Orion, eMoney, SharePoint, and Wealth Access</li>
+      <li>Determine which modules to activate first and in what sequence</li>
+      <li>Build the internal workflows that connect OneVest's agentic layer to your actual business processes</li>
+      <li>Build the rollout and training plan across 55+ offices</li>
+    </ul>
+
+    <p class="prose">I've done exactly this type of work - taking a new platform, mapping it against an existing Salesforce FSC org with 178 LWCs and 200+ Apex classes, building the integration layer, and deploying it across the organization.</p>
+
+    <div class="solution">
+      <div class="solution-label">My Solution</div>
+      <p class="prose" style="margin-bottom:0;">I lead the OneVest deployment end-to-end. I architect the integration with your existing stack. I build the rollout plan. I own the timeline.</p>
+      <p class="deliverable">Deliverable: OneVest integration architecture document within 60 days. Phase 1 deployment within 6 months.</p>
+    </div>
+  </div>
+
+  <!-- Problem 3 -->
+  <div class="problem-block">
+    <h3 class="problem-heading">Problem 3: M&amp;A Technology Integration Is Your Bottleneck</h3>
+
+    <p class="prose">Every acquisition brings a different CRM, custodian, planning tool, and document management system. At 15 deals a year, every week of integration delay compounds. There's no single owner of the end-to-end technology integration lifecycle.</p>
+
+    <div class="solution">
+      <div class="solution-label">My Solution</div>
+      <p class="prose" style="margin-bottom:0;">I've already designed an AI-driven M&amp;A integration framework. It uses MCP-connected API pipelines feeding a centralized data warehouse, with an exploratory AI agent that maps incoming firm schemas against a canonical data model. Each acquisition teaches the agent - reducing integration timelines from weeks to days as it matures. This is not a concept deck. I've built the architecture. It's documented on my portfolio and ready to deploy.</p>
+      <p class="deliverable">Deliverable: M&amp;A technology integration playbook within 90 days. First AI-assisted acquisition mapping within 6 months.</p>
+    </div>
+  </div>
+
+  <!-- Problem 4 -->
+  <div class="problem-block">
+    <h3 class="problem-heading">Problem 4: The "Manual Labor Tax"</h3>
+
+    <p class="prose">Your own press release called it out. Legacy wealth management systems create a tax of manual data reconciliation, fragmented workflows, and repetitive tasks. Your advisors are doing operations work instead of advising.</p>
+
+    <div class="solution">
+      <div class="solution-label">My Solution</div>
+      <p class="prose" style="margin-bottom:0;">I've already eliminated this at Balentine. I built automated data pipelines syncing 5,555 accounts and 20,000+ activities daily. I replaced a $140K/year vendor by rebuilding the account opening workflow internally in Salesforce. I built 7+ automated data pipelines across Salesforce, Addepar, Pershing, and Fidelity. The same approach - automated pipelines, intelligent agents, internal builds over vendor dependency - applies directly to Merit at scale.</p>
+      <p class="deliverable">Deliverable: Audit of top 10 manual workflows within 30 days. First three automated within 90 days.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== IV. HOW I MOVE MERIT INTO THE FUTURE ===== -->
+<section id="roadmap">
+  <div class="section-label">Section IV</div>
+  <hr class="section-rule">
+  <h2 class="section-heading">How I Move Merit Into the Future</h2>
+
+  <div class="phase-block">
+    <div class="phase-label">Phase 1 - Months 1-6</div>
+    <h3 class="phase-heading">Foundation</h3>
+    <ul>
+      <li>Listen and audit - understand the current tech stack, team capabilities, vendor contracts, and advisor pain points across offices</li>
+      <li>Quick wins - identify and eliminate the highest-friction manual processes in the first 90 days</li>
+      <li>OneVest architecture - define the integration plan, activate initial modules, connect to Salesforce FSC and Orion</li>
+      <li>M&amp;A integration playbook v1 - create the repeatable technology onboarding framework for acquired firms</li>
+      <li>Canonical data model - establish the single source of truth that every acquisition maps to</li>
+      <li>Technology roadmap - present to executive leadership team with clear milestones and investment requirements</li>
+    </ul>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-label">Phase 2 - Months 7-18</div>
+    <h3 class="phase-heading">Build &amp; Accelerate</h3>
+    <ul>
+      <li>OneVest fully operational - all offices on the unified platform, multi-custodial data flowing through a single interface</li>
+      <li>M&amp;A integration time cut by 50%+ - the AI agent is learning from each acquisition, reducing manual mapping</li>
+      <li>AI-powered advisor tools - meeting prep, client intelligence summaries, compliance automation</li>
+      <li>Technology team restructured - clear roles for Salesforce, infrastructure, data engineering, and integration; built around what Merit actually needs vs. what grew organically</li>
+      <li>Automated pipelines replacing manual workflows across the highest-impact processes</li>
+    </ul>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-label">Phase 3 - Months 19-36</div>
+    <h3 class="phase-heading">Competitive Moat</h3>
+    <ul>
+      <li>M&amp;A integration time cut by 75% - technology is a recruiting asset, not an integration headache</li>
+      <li>Merit's technology platform is a selling point for acquired firms - they join because of the tech</li>
+      <li>The "RIA of the Future" is real - not a tagline but a demonstrable technology advantage</li>
+      <li>AI agents handle middle-office operations autonomously - advisors focus entirely on client relationships</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== V. THE ROLE: CTO - PARTNER TRACK ===== -->
+<section id="role">
+  <div class="section-label">Section V</div>
+  <hr class="section-rule">
+  <h2 class="section-heading">The Role: CTO - Partner Track</h2>
+
+  <div class="section-label" style="margin-bottom:16px;">Why CTO</div>
+
+  <p class="prose">Merit's technology challenges are not operational - they're strategic. The OneVest deployment, the M&amp;A integration playbook, the AI automation layer, the vendor ecosystem - these are executive-level decisions that affect every office, every advisor, and every acquisition. The person owning them needs to be in the room when strategic decisions are made, not hearing about them after the fact.</p>
+
+  <p class="prose">CTO is the right title because it signals - internally to the team, externally to acquired firms, and to your PE partners - that Merit takes technology seriously enough to put it at the leadership table.</p>
+
+  <div class="section-label" style="margin-top:32px;margin-bottom:16px;">Why Partner Track (Not Day-One Partner)</div>
+
+  <p class="prose">I understand that creating a C-suite role and granting partnership to someone Merit hasn't worked with yet is a significant commitment. I'm not asking for that on faith. I'm asking for a defined path with clear milestones.</p>
+
+  <table class="data-table">
+    <thead>
+      <tr><th>Milestone</th><th>Timeline</th><th>What It Proves</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="row-label">OneVest integration architecture delivered</span></td>
+        <td>60 days</td>
+        <td>I can assess Merit's stack and design at enterprise scale</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">First three manual workflows automated</span></td>
+        <td>90 days</td>
+        <td>I can deliver quick wins that advisors feel immediately</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">M&amp;A integration playbook operational</span></td>
+        <td>6 months</td>
+        <td>I can build the repeatable framework Merit needs for 15 deals/year</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">OneVest Phase 1 deployed across offices</span></td>
+        <td>6-9 months</td>
+        <td>I can execute a firm-wide platform deployment</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">First AI-assisted acquisition mapping completed</span></td>
+        <td>6-9 months</td>
+        <td>The M&amp;A technology flywheel is real, not theoretical</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">Partner review</span></td>
+        <td>12 months</td>
+        <td>Based on delivery against the above, formal partnership discussion</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="prose">This protects Merit. You're not granting equity to an unknown - you're granting equity to someone who has already proven they can deliver at your scale. And it protects me. I'm not working toward a vague "maybe someday" - I have a defined timeline and measurable criteria.</p>
+
+  <p class="prose">At the 12-month mark, if I've delivered what's outlined above, the conversation shifts from "should we make him a partner" to "how do we structure the partnership to keep him."</p>
+</section>
+
+<!-- ===== VI. COMPENSATION ===== -->
+<section id="compensation">
+  <div class="section-label">Section VI</div>
+  <hr class="section-rule">
+  <h2 class="section-heading">Compensation</h2>
+
+  <table class="data-table">
+    <thead>
+      <tr><th>Component</th><th>Amount</th><th>Notes</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="row-label">Base Salary</span></td>
+        <td class="salary-fig">$275K-$300K</td>
+        <td class="comp-notes">Market-aligned for CTO at a $24B PE-backed RIA in Atlanta</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">Annual Bonus</span></td>
+        <td class="salary-fig">35%-50% target</td>
+        <td class="comp-notes">$96K-$150K. Tied to specific deliverables: OneVest deployment, M&amp;A integration velocity, automation milestones</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">Signing Bonus</span></td>
+        <td class="salary-fig">$75K-$100K</td>
+        <td class="comp-notes">Compensates for forgoing active retention incentives and competing offers at current firm</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">Partner Track Equity</span></td>
+        <td class="salary-fig">Defined at 12-month review</td>
+        <td class="comp-notes">0.25%-0.75% vesting over 3-4 years. Triggered by milestone delivery above. Merit is 80% advisor/employee-owned - I want to be aligned with the firm's long-term success, not just drawing a salary.</td>
+      </tr>
+      <tr>
+        <td><span class="row-label">Title</span></td>
+        <td style="font-weight:600;color:var(--black);">Chief Technology Officer</td>
+        <td class="comp-notes">C-suite. Partner track with 12-month milestone review.</td>
+      </tr>
+      <tr class="row-total">
+        <td><span class="row-label">Year 1 Total</span></td>
+        <td class="salary-fig" style="font-size:1.05rem;">$446K-$550K</td>
+        <td class="comp-notes">Including signing bonus, pre-equity</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table class="data-table" style="margin-top:0;">
+    <tbody>
+      <tr>
+        <td style="color:var(--mid-gray);font-weight:500;">Steady-State Annual</td>
+        <td class="salary-fig" style="color:var(--mid-gray);">$371K-$450K</td>
+        <td class="comp-notes">Base + bonus, pre-equity</td>
+      </tr>
+      <tr>
+        <td style="color:var(--mid-gray);font-weight:500;">With Partnership (Year 2+)</td>
+        <td class="salary-fig" style="color:var(--mid-gray);">Equity participation</td>
+        <td class="comp-notes">In firm growth and future liquidity events. The real wealth creation vehicle at a PE-backed firm with three investors and a likely exit window in 3-5 years.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="section-label" style="margin-top:32px;margin-bottom:16px;">Why This Package</div>
+
+  <p class="prose">My documented compensation analysis shows that my current total comp is significantly below market for the scope of work I perform - at a firm one-fifth the size of Merit.</p>
+
+  <p class="prose">I have active retention incentives and competing opportunities on the table. I'm choosing Merit because of the scale of the opportunity, not because I need to leave - and the comp should reflect that.</p>
+
+  <p class="prose">Merit is a $24B firm with 350+ employees and 55+ offices. The scope, complexity, and impact are 5x what I manage today.</p>
+
+  <p class="prose">The partner track is the key differentiator. I'm not optimizing for the highest Year 1 salary - I'm optimizing for long-term alignment with a firm I believe in. The equity is what makes this a career decision rather than a job change.</p>
+
+  <div class="callout">
+    <p>I'm happy to discuss the full picture of what I'm walking away from in person.</p>
+  </div>
+</section>
+
+<!-- ===== VII. WHY ME, WHY NOW ===== -->
+<section id="close">
+  <div class="section-label">Section VII</div>
+  <hr class="section-rule">
+  <h2 class="section-heading">Why Me, Why Now</h2>
+
+  <p class="prose">There are a lot of ways to fill a technology leadership role. You could hire from big tech or fintech - but they'll spend 12 months learning RIA operations, Salesforce FSC at the component level, and how wealth management actually works. That's 12 months of OneVest deployment delay and 12 months of M&amp;A integration debt.</p>
+
+  <p class="prose">Or you can hire someone who's already built the thing you need. Someone who's done Salesforce FSC from scratch - 178 LWCs, 200+ Apex classes. Who's built AI agents that run in production. Who's automated custodian data pipelines. Who's passed an SEC exam with zero findings. Who's designed an M&amp;A integration framework specifically for RIA acquisitions. Who understands this industry because they've lived it every day for 3.5 years.</p>
+
+  <div class="validation" style="margin:28px 0;">
+    <p>&ldquo;Balentine's tech is 3-4 years ahead of where Merit's is today.&rdquo;</p>
+    <div class="attribution">Head of Wealth Solutions, Merit Financial Advisors</div>
+  </div>
+
+  <p class="prose">I'm the person who built it. And I've already designed the M&amp;A integration framework Merit needs - it's on my portfolio, ready to deploy.</p>
+
+  <p class="prose">The partner track isn't a perk I'm asking for. It's an alignment mechanism. When I have equity in Merit's success, every acquisition I integrate faster, every workflow I automate, every advisor I free up from manual work - that's my upside too. That's how you get a technology leader who thinks like an owner, not an employee.</p>
+
+  <p class="prose">Every month without a senior technology leader is a month of OneVest deployment delay, a month of manual M&amp;A integration, and a month of the "manual labor tax" compounding across 55+ offices.</p>
+
+  <div class="callout accent">
+    <p style="font-size:1.05rem;font-weight:600;color:var(--black);">I'm ready to start.</p>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="report-footer">
+  <p>Dre Forbes &middot; Atlanta, GA &middot; March 2026</p>
+</footer>
+
+</article>
+
+</body>
+</html>
